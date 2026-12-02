@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="uoc_blue">#4084c0</color>
+    <color name="uoc_neon">#33CCFF</color>
+    <color name="uoc_light">#ADD8E6</color>
+    <color name="uoc_dark">#001020</color>
+    <color name="uoc_warning">#E24B4B</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

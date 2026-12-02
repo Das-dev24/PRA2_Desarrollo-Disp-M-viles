@@ -1,0 +1,32 @@
+<resources>
+    <string name="hint_user">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="action_login">Entrar</string>
+    <string name="login_error">Credenciales incorrectas</string>
+    <string name="logo_description">Logotipo de la UOC</string>
+    <string name="cover_description">Portada del juego</string>
+
+    <string name="collection_title">MI LUDOTECA</string>
+    <string name="collection_subtitle">[Completa los retos de cada juego de tu colección.]</string>
+    <string name="progress_label">Progreso</string>
+
+    <string name="challenges_title">RETOS DEL JUEGO</string>
+    <string name="challenges_subtitle">[Marca los retos que has conseguido en tus partidas.]</string>
+    <string name="challenges_warning">Los retos no completados no puntúan en el progreso total de la colección.</string>
+    <string name="action_exit">Guardar</string>
+
+    <string name="welcome_back">¡Hola de nuevo, %1$s!</string>
+    <string name="game_subtitle">%1$s · %2$d min</string>
+    <string name="action_register">Registrarse</string>
+    <string name="authentication_failed">Authentication failed</string>
+    <string name="registration_ok">Usuario registrado correctamente</string>
+    <string name="registration_failed">No se ha podido registrar el usuario</string>
+    <string name="action_add_game">Añadir juego</string>
+    <string name="add_game_title">NUEVO JUEGO EN LA LUDOTECA</string>
+    <string name="hint_game_id">Identificador (1, 2, 3...)</string>
+    <string name="hint_game_name">Nombre del juego</string>
+    <string name="hint_game_players">Jugadores (p. ej. 2-4 jugadores)</string>
+    <string name="hint_game_minutes">Duración en minutos</string>
+    <string name="action_ok">Aceptar</string>
+    <string name="add_game_error">Hay que informar el identificador y el nombre</string>
+</resources>

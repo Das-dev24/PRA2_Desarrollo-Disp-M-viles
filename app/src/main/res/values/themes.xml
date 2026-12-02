@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.UOCLudoteca" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/uoc_blue</item>
+        <item name="colorSecondary">@color/uoc_neon</item>
+        <item name="android:statusBarColor" tools:targetApi="21">@color/uoc_dark</item>
+    </style>
+</resources>

@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name" translatable="false">UOCLudoteca</string>
+
+    <string name="hint_user">Correu electrònic</string>
+    <string name="hint_password">Contrasenya</string>
+    <string name="action_login">Entrar</string>
+    <string name="login_error">Credencials incorrectes</string>
+    <string name="logo_description">Logotip de la UOC</string>
+    <string name="cover_description">Portada del joc</string>
+
+    <string name="collection_title">LA MEVA LUDOTECA</string>
+    <string name="collection_subtitle">[Completa els reptes de cada joc de la teva col·lecció.]</string>
+    <string name="progress_label">Progrés</string>
+
+    <string name="challenges_title">REPTES DEL JOC</string>
+    <string name="challenges_subtitle">[Marca els reptes que has aconseguit a les teves partides.]</string>
+    <string name="challenges_warning">Els reptes no completats no puntuen al progrés total de la col·lecció.</string>
+    <string name="action_exit">Desar</string>
+
+    <string name="welcome_back">Hola de nou, %1$s!</string>
+    <string name="game_subtitle">%1$s · %2$d min</string>
+    <string name="percentage" translatable="false">%1$d%%</string>
+    <string name="challenge_count" translatable="false">[%1$d/%2$d]</string>
+    <string name="action_register">Registrar-se</string>
+    <string name="authentication_failed">Authentication failed</string>
+    <string name="registration_ok">Usuari registrat correctament</string>
+    <string name="registration_failed">No s\'ha pogut registrar l\'usuari</string>
+    <string name="action_add_game">Afegir joc</string>
+    <string name="add_game_title">NOU JOC A LA LUDOTECA</string>
+    <string name="hint_game_id">Identificador (1, 2, 3...)</string>
+    <string name="hint_game_name">Nom del joc</string>
+    <string name="hint_game_players">Jugadors (p. ex. 2-4 jugadors)</string>
+    <string name="hint_game_minutes">Durada en minuts</string>
+    <string name="action_ok">Acceptar</string>
+    <string name="add_game_error">Cal informar l\'identificador i el nom</string>
+</resources>
