@@ -19,3 +19,6 @@ app/google-services.json
 *.jks
 *.keystore
 keystore.properties
+
+# Generated artifacts (APK, AAB, mapping)
+/app/release/
